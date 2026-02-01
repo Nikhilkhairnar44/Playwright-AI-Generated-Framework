@@ -1,0 +1,22 @@
+{
+  "name": "playwright-cucumber-framework",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:ui": "cucumber-js --tags @ui",
+    "test:ui:headed": "cross-env HEADLESS=false cucumber-js --tags @ui",
+    "test:api": "cucumber-js --tags @api",
+    "test:smoke": "cucumber-js --tags @smoke",
+    "allure:generate": "allure generate reports/allure-results --clean",
+    "allure:open": "allure open"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@playwright/test": "^1.43.0",
+    "allure-commandline": "^2.27.0",
+    "dotenv": "^16.4.0",
+    "cross-env": "^7.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
